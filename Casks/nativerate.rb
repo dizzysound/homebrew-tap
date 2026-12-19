@@ -1,6 +1,6 @@
 cask "nativerate" do
-  version "0.30"
-  sha256 "4684058e4328e9e4f6fca07ae087037dad731abf5af34d458cd461b6bc9f66e0"
+  version "0.40"
+  sha256 "5df4efe3d18de1728b08c56ff2ac0be41eabda967957d4bdc49c73179fc0ce28"
 
   url "https://github.com/dizzysound/Nativerate/releases/download/v#{version}/Nativerate-#{version}.dmg"
   name "Nativerate"
